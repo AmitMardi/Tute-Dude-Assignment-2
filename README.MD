@@ -10,7 +10,7 @@ It then checks whether the number is **even** or **odd** and displays the result
 3. The program will print whether the number is even or odd.
 
 
-# ask 02: Sum of Integers from 1 to 50 Using a Loop
+# Task 02: Sum of Integers from 1 to 50 Using a Loop
 
 This Python program calculates and displays the sum of all integers from 1 to 50 using a loop.
 
@@ -18,4 +18,5 @@ This Python program calculates and displays the sum of all integers from 1 to 50
 
 1. Run the program.
 2. The program will automatically calculate and display the total sum.
+
 
